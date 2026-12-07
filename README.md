@@ -42,11 +42,3 @@
 | [Card Arena Saga](https://github.com/wnsfus123/Card-Arena-Saga) | Unity와 C#으로 만든 카드 수집형 RPG 팀 프로젝트 |
 | [Edendelia](https://github.com/wnsfus123/Edendelia) | Unity 기반 게임 프로젝트 |
 | [Shopping Mall](https://github.com/wnsfus123/shopingmall-web) | Express와 Socket.IO를 활용한 이미지 업로드 및 쇼핑몰 웹 개발 |
-
-## 📊 GitHub 활동
-
-[![GitHub 공개 활동 통계](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wnsfus123&theme=tokyonight)](https://github.com/wnsfus123?tab=repositories)
-
-![공개 저장소별 언어](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wnsfus123&theme=tokyonight)
-
-![기여 활동 애니메이션](snake.svg)
